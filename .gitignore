@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+scorer_results/
+model.joblib
